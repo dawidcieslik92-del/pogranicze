@@ -2,6 +2,7 @@ extends Control
 ## A controlled rendering comparison, intentionally isolated from gameplay.
 const VILLAGE = preload("res://scenes/village_lab.tscn")
 const GUARD = preload("res://assets/realistic/guard.glb")
+const Motion = preload("res://scripts/guard_locomotion.gd")
 const RESOLUTION := Vector2i(1280,800)
 var live: SubViewport
 var actor_layer: SubViewport
@@ -15,6 +16,7 @@ var label: Label
 var ready_for_input := false
 var hybrid := false
 var position_on_map := Vector3.ZERO
+var motions: Array[Node] = []
 
 func _ready() -> void:
 	live = make_viewport(false)
@@ -92,9 +94,10 @@ func make_actor(parent: Node) -> Node3D:
 	parent.add_child(holder)
 	var actor := GUARD.instantiate() as Node3D
 	holder.add_child(actor)
-	var animation := actor.find_children("*","AnimationPlayer",true,false)[0] as AnimationPlayer
-	animation.get_animation("Idle_02").loop_mode = Animation.LOOP_LINEAR
-	animation.play("Idle_02")
+	var motion := Motion.new()
+	holder.add_child(motion)
+	if motion.setup(actor):
+		motions.append(motion)
 	# Contact shadow also works on the transparent hybrid layer.
 	var shadow := MeshInstance3D.new()
 	var mesh := PlaneMesh.new()
@@ -136,5 +139,7 @@ func _process(delta: float) -> void:
 	if not ready_for_input:
 		return
 	var direction := Vector3(float(Input.is_physical_key_pressed(KEY_D))-float(Input.is_physical_key_pressed(KEY_A)),0.0,float(Input.is_physical_key_pressed(KEY_S))-float(Input.is_physical_key_pressed(KEY_W)))
+	for motion in motions:
+		motion.set_moving(2.4 if direction != Vector3.ZERO else 0.0)
 	if direction != Vector3.ZERO:
-		move_actor(direction.normalized()*4.0*delta)
+		move_actor(direction.normalized()*2.4*delta)
