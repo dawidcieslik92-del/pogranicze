@@ -1,0 +1,2 @@
+# Wznowienie
+Repo dawidcieslik92-del/pogranicze. Pierwszy zapis GDD potwierdzony. Etap dokumentacji. Następnie ustalić silnik i kontrakty, sprawdzić istniejący kod prototypu, utworzyć gałęzie i przypisać moduły. Nie zakładać, że kod prototypu znajduje się w repo. Żadna mechanika nie została jeszcze zweryfikowana w tym repo.
