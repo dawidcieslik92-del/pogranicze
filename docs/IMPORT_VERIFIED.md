@@ -1,0 +1,2 @@
+# Import Pre-Alpha 0.4
+Remote archive commit 411507d418d2ea1e846cfc2b5b3db8cda15e244b. Recursive tree returned 243 blobs, not truncated. project.godot, assets, scenes, scripts, tests and docs present. Full byte-for-byte comparison with original ZIP and runtime tests not yet performed. Archive branch retained; integration/prealpha-0.5 starts from imported commit. Existing dev branches predate import; merge baseline before implementation, preserve presentation decisions. No paid workflows initiated.
