@@ -13,3 +13,6 @@
 /addons/com.heroiclabs.nakama/
 /backend/.env
 /backend/data/
+
+/assets/animation/UAL1_Standard.glb
+/assets/animation/UAL1_Standard.glb.import

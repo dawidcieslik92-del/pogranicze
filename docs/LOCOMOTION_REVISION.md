@@ -1,0 +1,12 @@
+# Korekta chodu i biegu — 23.12.2026
+Użytkownik słusznie odrzucił nienaturalne ułożenie rąk po retargetingu KayKit. Nie używamy tych animacji do realistycznego strażnika. Pobrano darmową wersję Quaternius Universal Animation Library Standard (CC0), sprawdzono SHA-256, wybrano pięć klipów Idle, Walk, Walk_Formal, Jog_Fwd, Sprint. Korzystamy z wbudowanego RetargetModifier3D z dopasowaniem 22 kości (w tym obojczyków, szyi i trzech kości kręgosłupa). Model i proporcje guard.glb nie zmieniają się. W porównaniu 3D/2.5D chodzenie WASD, bieg z SHIFT.
+Zbudowano zwarty donor animacji 65 KB bez geometrii manekina; źródłowy GLB 7,3 MB nie musi być pobierany przy użyciu. Zmiany dotyczą tylko odrębnej sceny testowej.
+Test lokalny bez oryginalnego GLB: 8/8 retargeting, 6/6 render dwóch faz chodu i dwóch faz truchtu, 9/9 porównania 3D/2.5D. Obejrzano faktyczne rendery. Ręce podczas chodu są bliżej tułowia niż przy KayKit; bieg zachowuje zgięcie łokci i zamach. Nadal wymagane sprawdzenie pełnej płynności, kontaktu stóp z podłożem, kolizji peleryny i finalnej akceptacji. Nie jest to ukończony ruch w głównej grze.
+- [Chód A](screenshots/ual-guard-walk-a.png)
+- [Chód B](screenshots/ual-guard-walk-b.png)
+- [Bieg A](screenshots/ual-guard-jog-a.png)
+- [Bieg B](screenshots/ual-guard-jog-b.png)
+Bez kosztów i GitHub Actions. Zabezpieczona licencja i możliwość ponownego zbudowania: assets/animation/README.md.
+
+## Priorytet artystyczny po uwadze użytkownika
+Użytkownik odrzucił także domy przypominające Sims, zbyt wysokie drzewa i sztuczną roślinność. Nie traktować obecnej Strażnicy jako zaakceptowanego układu. Projektować skalę czynników razem, od postaci (ok. 1,8 m) i drzwi (ok. 2 m), dobierać drzewa, krzewy, trawy, skały, zabudowę i oświetlenie jako spójny realistyczny zestaw, zróżnicować rozmiary i nie rozstawiać drzew mechanicznie; dobrać kadrowanie kamery od góry. Nie kopiować grafiki Broken Ranks. Katalogi do wspólnego przeglądu: https://polyhaven.com/models/nature/trees , https://polyhaven.com/models/nature/plants , https://polyhaven.com/models/nature , https://sketchfab.com/ , https://www.fab.com/ , https://ambientcg.com/ , https://itch.io/game-assets/free/tag-dark-fantasy/tag-fbx . Poly Haven i ambientCG CC0; dla innych bibliotek sprawdzać licencję konkretnego modelu (Fab Standard nie pozwala publicznie udostępniać nieopakowanych surowych zasobów). Nie kupować modeli bez zgody.

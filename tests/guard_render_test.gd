@@ -33,17 +33,21 @@ func run():
 	if not motion.setup(actor):
 		quit(1)
 		return
-	motion.set_moving(2.4)
-	await create_timer(0.3).timeout
-	motion.player.pause()
-	await RenderingServer.frame_post_draw
-	var a:=root.get_texture().get_image()
-	a.save_png("res://visual-output/guard-walk-a.png")
-	motion.player.play()
-	await create_timer(0.35).timeout
-	motion.player.pause()
-	await RenderingServer.frame_post_draw
-	var b:=root.get_texture().get_image()
-	b.save_png("res://visual-output/guard-walk-b.png")
-	print("Walk frame differs: ",a.get_data()!=b.get_data())
-	quit(0 if a.get_data()!=b.get_data() else 1)
+	var checks := 0
+	for entry in [["Walking_A","walk"],["Running_A","jog"]]:
+		motion.play(entry[0])
+		# Let the clip reach its first pose and then capture two separated phases.
+		await create_timer(0.25).timeout
+		motion.player.pause()
+		await RenderingServer.frame_post_draw
+		var a:=root.get_texture().get_image()
+		if a.save_png("res://visual-output/ual-guard-"+entry[1]+"-a.png")==OK: checks+=1
+		motion.player.play()
+		await create_timer(0.28).timeout
+		motion.player.pause()
+		await RenderingServer.frame_post_draw
+		var b:=root.get_texture().get_image()
+		if b.save_png("res://visual-output/ual-guard-"+entry[1]+"-b.png")==OK: checks+=1
+		if a.get_data()!=b.get_data(): checks+=1
+	print("Locomotion render checks: ",checks,"/6")
+	quit(0 if checks==6 else 1)

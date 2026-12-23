@@ -120,7 +120,7 @@ func set_mode(use_hybrid: bool) -> void:
 	actor_image.visible = hybrid
 	live.render_target_update_mode = SubViewport.UPDATE_DISABLED if hybrid else SubViewport.UPDATE_ALWAYS
 	actor_layer.render_target_update_mode = SubViewport.UPDATE_ALWAYS if hybrid else SubViewport.UPDATE_DISABLED
-	label.text = ("%s   |   TAB: porównaj   WASD: ruch" % ("2.5D — tło statyczne" if hybrid else "3D — scena na żywo"))
+	label.text = ("%s   |   TAB: porównaj   WASD: ruch   SHIFT: bieg" % ("2.5D — tło statyczne" if hybrid else "3D — scena na żywo"))
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if ready_for_input and event is InputEventKey and event.pressed and not event.echo and event.keycode == KEY_TAB:
@@ -139,7 +139,8 @@ func _process(delta: float) -> void:
 	if not ready_for_input:
 		return
 	var direction := Vector3(float(Input.is_physical_key_pressed(KEY_D))-float(Input.is_physical_key_pressed(KEY_A)),0.0,float(Input.is_physical_key_pressed(KEY_S))-float(Input.is_physical_key_pressed(KEY_W)))
+	var speed := 4.0 if Input.is_physical_key_pressed(KEY_SHIFT) else 2.4
 	for motion in motions:
-		motion.set_moving(2.4 if direction != Vector3.ZERO else 0.0)
+		motion.set_moving(speed if direction != Vector3.ZERO else 0.0)
 	if direction != Vector3.ZERO:
-		move_actor(direction.normalized()*2.4*delta)
+		move_actor(direction.normalized()*speed*delta)
