@@ -1,3 +1,12 @@
 .godot/
 *.tmp
 *.zip
+
+/addons/terrain_3d/
+/visual-output/
+/assets/village/*.glb
+/assets/village/*.import
+/assets/village/*.png
+/assets/village/*.jpg
+
+/tools/village_converter/node_modules/
