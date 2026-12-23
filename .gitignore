@@ -10,3 +10,6 @@
 /assets/village/*.jpg
 
 /tools/village_converter/node_modules/
+/addons/com.heroiclabs.nakama/
+/backend/.env
+/backend/data/
