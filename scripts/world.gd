@@ -997,57 +997,30 @@ func hide_extras(n: Node, model: String) -> void:
 	for c in n.get_children(): hide_extras(c,model)
 
 func add_character(root: Node3D, model: String, height: float) -> void:
-	var file="guard"
-	if model=="Knight": file="plate" if gear_style==1 else "under"
-	elif model=="Skeleton_Warrior": file="plate"
-	elif model=="Skeleton_Minion" or model=="Rogue_Hooded": file="inquisitor"
-	var packed=model_scene("res://assets/realistic/"+file+".glb")
-	if packed==null: return
-	var holder=Node3D.new()
+	# Temporary known-scale rig: isolate the faulty realistic skin/retarget pipeline.
+	var packed = model_scene("res://assets/kaykit/"+model+".glb")
+	if packed == null: return
+	var holder = Node3D.new()
 	root.add_child(holder)
 	root.set_meta("character_holder",holder)
-	var inst=packed.instantiate() as Node3D
+	if root.has_meta("realistic_rig"): root.remove_meta("realistic_rig")
+	if root.has_meta("animation"): root.remove_meta("animation")
+	if root.has_meta("equipment"):
+		var old_equip: Node3D = root.get_meta("equipment")
+		if is_instance_valid(old_equip): old_equip.queue_free()
+		root.remove_meta("equipment")
+	var inst = packed.instantiate() as Node3D
 	holder.add_child(inst)
-	var b=get_scene_bounds(inst)
-	var factor=minf(height/maxf(0.01,b.size.y), height*1.5/maxf(0.01,maxf(b.size.x,b.size.z)))
-	inst.position-=Vector3(b.get_center().x,b.position.y,b.get_center().z)
-	holder.scale=Vector3.ONE*factor
+	hide_extras(inst,model)
+	var b = get_scene_bounds(inst)
+	var factor = minf(height/maxf(0.01,b.size.y),height*1.5/maxf(0.01,maxf(b.size.x,b.size.z)))
+	inst.position -= Vector3(b.get_center().x,b.position.y,b.get_center().z)
+	holder.scale = Vector3.ONE*factor
 	apply_livery(inst,model)
-	var skeleton=find_skeleton(inst)
-	if skeleton:
-		var mod=preload("res://scripts/humanoid_motion.gd").new()
-		mod.actor=root
-		skeleton.add_child(mod)
-		root.set_meta("realistic_rig",skeleton)
-		if model=="Knight" or model.begins_with("Skeleton"):
-			var attachment=BoneAttachment3D.new()
-			attachment.bone_name="RightHand"
-			skeleton.add_child(attachment)
-			var equip=Node3D.new()
-			attachment.add_child(equip)
-			var world_scale=attachment.global_transform.basis.get_scale().abs()
-			equip.scale=Vector3.ONE/maxf(0.0001,world_scale.y)
-			equip.rotation_degrees=Vector3(0,0,90)
-			root.set_meta("equipment",equip)
-			if model.begins_with("Skeleton"):
-				box(equip,Vector3(0,0.12,0),Vector3(0.07,0.25,0.07),Color("#584633"))
-				box(equip,Vector3(0,0.53,0),Vector3(0.12,0.70,0.045),Color("#686e68"))
-	var a=find_anim(inst)
-	if a:
-		root.set_meta("animation",a)
-		if file in ["under","plate"]:
-			var source=model_scene("res://assets/realistic/guard.glb").instantiate()
-			var anim=find_anim(source).get_animation("Idle_02").duplicate() as Animation
-			for i in range(anim.get_track_count()-1,-1,-1):
-				if anim.track_get_type(i)!=Animation.TYPE_ROTATION_3D: anim.remove_track(i)
-			var lib=AnimationLibrary.new()
-			lib.add_animation("Idle_02",anim)
-			a.add_animation_library("retarget",lib)
-			source.free()
-		var idle="retarget/Idle_02" if file in ["under","plate"] else ("Idle_12" if file=="inquisitor" else "Idle_02")
-		if a.has_animation(idle):
-			a.get_animation(idle).loop_mode=Animation.LOOP_LINEAR
-			a.play(idle)
+	var equip = Node3D.new()
+	root.add_child(equip)
+	equip.position = Vector3(height*0.28,height*0.48,0)
+	root.set_meta("equipment",equip)
 	root.set_meta("motion","Idle")
 	if model=="Knight": active_armor=gear_style
 
