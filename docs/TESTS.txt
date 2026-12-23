@@ -1,0 +1,46 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS progression and rollover
+PASS insufficient material prevents upgrade
+PASS upgrade consumes exactly the price and materials
+PASS potion
+PASS buy
+PASS sell
+PASS save data round trip
+PASS world initial content
+PASS orthographic camera
+PASS imported scenery instantiated
+PASS rigged protagonist loaded
+PASS imported movement animations
+PASS rigged enemy loaded
+PASS skill icons imported
+PASS inventory slots built
+PASS new humanoid rig loaded
+PASS weapon attached to hand
+PASS spawn area revealed
+PASS exploration expands
+PASS minimap centered on player
+PASS M opens world atlas
+PASS M closes atlas
+PASS dark grade initial state
+PASS grade can be disabled
+PASS grade can be restored
+PASS new terrain textures imported
+PASS initial spawn
+PASS attack has windup before damage
+PASS combat defeat grants loot
+PASS monster respawn
+PASS gathering has cast time
+PASS resource gathering
+PASS NPC upgrade integration
+PASS equipping plate changes visible rig
+PASS unequip armor returns to gambeson
+PASS NPC trade integration
+PASS boss and AoE skill
+PASS enemy attack has telegraph
+PASS dodge avoids telegraphed damage
+PASS standing in attack zone takes damage
+PASS local persistent save
+PASS map and gathering progression persisted
+PASS exploration loaded from save
+RESULT: 43 / 43 checks passed
