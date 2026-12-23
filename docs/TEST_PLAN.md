@@ -1,0 +1,2 @@
+# Testy
+Ruch i kolizje; skala i kamera; walka i nagrody; pełny ekwipunek; przenoszenie stosów; depozyt po restarcie; brak środków; odkupienie; anulowanie i powtórzenie transakcji; zapis uszkodzony; migracja; nagroda zadania jednokrotna; testy wizualne i ergonomiczne. Nie oznaczać jako zaliczone bez wyniku.
