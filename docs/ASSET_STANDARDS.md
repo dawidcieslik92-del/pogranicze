@@ -1,0 +1,2 @@
+# Standardy zasobów
+Przed produkcją ustalić jednostkę świata, wzorcową wysokość postaci, skalę kamery i siatkę kolizji. Każdy zasób sprawdzać obok wzorcowej postaci, drzwi i drzewa. Spójna perspektywa, oświetlenie, animacje i punkty zaczepienia. Rejestr licencji. Wartości liczbowe po wyborze silnika.
