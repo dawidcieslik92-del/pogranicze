@@ -1031,8 +1031,12 @@ func hide_extras(n: Node, model: String) -> void:
 	for c in n.get_children(): hide_extras(c,model)
 
 func add_character(root: Node3D, model: String, height: float) -> void:
-	# Temporary known-scale rig: isolate the faulty realistic skin/retarget pipeline.
-	var packed = model_scene("res://assets/kaykit/"+model+".glb")
+	# Normalize rest-pose geometry without imported animation scale tracks.
+	var file = "guard"
+	if model=="Knight": file="plate" if gear_style==1 else "under"
+	elif model=="Skeleton_Warrior": file="plate"
+	elif model=="Skeleton_Minion" or model=="Rogue_Hooded": file="inquisitor"
+	var packed = model_scene("res://assets/realistic/"+file+".glb")
 	if packed == null: return
 	var holder = Node3D.new()
 	root.add_child(holder)
@@ -1045,8 +1049,14 @@ func add_character(root: Node3D, model: String, height: float) -> void:
 		root.remove_meta("equipment")
 	var inst = packed.instantiate() as Node3D
 	holder.add_child(inst)
-	hide_extras(inst,model)
-	var b = get_scene_bounds(inst)
+	var rig = find_skeleton(inst)
+	var anim = find_anim(inst)
+	if anim: anim.stop()
+	if rig:
+		rig.reset_bone_poses()
+		rig.force_update_all_bone_transforms()
+	var b = get_rest_mesh_bounds(inst, inst)
+	if b.size.y < 0.01: b = get_scene_bounds(inst)
 	var factor = minf(height/maxf(0.01,b.size.y),height*1.5/maxf(0.01,maxf(b.size.x,b.size.z)))
 	inst.position -= Vector3(b.get_center().x,b.position.y,b.get_center().z)
 	holder.scale = Vector3.ONE*factor
@@ -1055,8 +1065,30 @@ func add_character(root: Node3D, model: String, height: float) -> void:
 	root.add_child(equip)
 	equip.position = Vector3(height*0.28,height*0.48,0)
 	root.set_meta("equipment",equip)
+	if rig:
+		var mod = preload("res://scripts/humanoid_motion.gd").new()
+		mod.actor = root
+		rig.add_child(mod)
+		root.set_meta("realistic_rig",rig)
+		root.set_meta("animation",true)
 	root.set_meta("motion","Idle")
 	if model=="Knight": active_armor=gear_style
+
+func get_rest_mesh_bounds(node: Node, origin: Node3D) -> AABB:
+	var result = AABB()
+	var valid = false
+	if node is MeshInstance3D and node.mesh != null:
+		var mesh_node = node as MeshInstance3D
+		var baked = mesh_node.bake_mesh_from_current_skeleton_pose() if mesh_node.skin != null else null
+		var bounds = baked.get_aabb() if baked != null else mesh_node.mesh.get_aabb()
+		result = (origin.global_transform.affine_inverse() * mesh_node.global_transform) * bounds
+		valid = true
+	for child in node.get_children():
+		var bounds = get_rest_mesh_bounds(child, origin)
+		if bounds.size.length_squared() > 0.000001:
+			result = result.merge(bounds) if valid else bounds
+			valid = true
+	return result
 
 func play_anim(root: Node3D, clip: String, force: bool=false) -> void:
 	if not root.has_meta("animation"): return
