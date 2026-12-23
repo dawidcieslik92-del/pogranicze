@@ -1,0 +1,2 @@
+# Roadmap
+P0: fundament, osada, walka, łupy, ekwipunek, depozyt, handel, kowal, alchemik, zadania, zapis. P1: regiony, klasy, crafting, bossowie. P2: multiplayer, społeczność, endgame. Bramka każdego etapu: testy, grywalność, akceptacja.
