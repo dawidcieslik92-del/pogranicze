@@ -1,0 +1,2 @@
+# Bezpieczeństwo
+Brak sekretów w repo. Walidacja danych, autoryzacja właściciela przedmiotu, atomowe transakcje, idempotencja, audyt, limity, serwer autorytatywny. Nie ufać klientowi w ekonomii. Testy duplikacji i reconnect. Repo publiczne: nie publikować danych prywatnych.
