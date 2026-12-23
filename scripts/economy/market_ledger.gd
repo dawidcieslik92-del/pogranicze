@@ -69,3 +69,42 @@ func fill(actor: String, id: int, amount: int) -> bool:
 	if o.amount == 0:
 		offers.erase(id)
 	return true
+
+# Match an existing reserved order against compatible resting orders.
+# Execution uses the older order's price; excess reserved gold is refunded.
+func match_order(id: int) -> int:
+	if not offers.has(id):
+		return 0
+	var incoming: Dictionary = offers[id]
+	var candidates: Array = []
+	for other_id in offers.keys():
+		var other: Dictionary = offers[other_id]
+		if other_id == id or other.owner == incoming.owner or other.item != incoming.item or other.buy == incoming.buy:
+			continue
+		if (incoming.buy and other.price <= incoming.price) or (not incoming.buy and other.price >= incoming.price):
+			candidates.append(other_id)
+	candidates.sort_custom(func(a, b):
+		if offers[a].price == offers[b].price:
+			return a < b
+		return offers[a].price < offers[b].price if incoming.buy else offers[a].price > offers[b].price
+	)
+	var filled: int = 0
+	for other_id in candidates:
+		if incoming.amount == 0:
+			break
+		var other: Dictionary = offers[other_id]
+		var bid: Dictionary = incoming if incoming.buy else other
+		var ask: Dictionary = other if incoming.buy else incoming
+		var units: int = mini(bid.amount, ask.amount)
+		var price: int = other.price if other_id < id else incoming.price
+		gold[ask.owner] = balance(ask.owner) + units * price
+		gold[bid.owner] = balance(bid.owner) + units * (bid.price - price)
+		_stock_add(bid.owner, bid.item, units)
+		bid.amount -= units
+		ask.amount -= units
+		filled += units
+		if other.amount == 0:
+			offers.erase(other_id)
+	if incoming.amount == 0:
+		offers.erase(id)
+	return filled
