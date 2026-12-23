@@ -1,0 +1,2 @@
+# Backup
+Regularne commity, tagi stabilnych wydań, kopia git wszystkich refs oraz zasobów poza repo jeśli istnieją. Sumy SHA256, test odtworzenia. Instalatory archiwizować niezależnie od wygasających artefaktów. Nie deklarować wykonanej kopii bez weryfikacji.
