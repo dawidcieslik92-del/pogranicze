@@ -1,0 +1,2 @@
+# Workflow
+Main stabilny; praca na dev/core, dev/world, dev/economy, dev/progression, dev/presentation, dev/network, dev/qa. Przed zmianami odczytaj GDD, ARCHITECTURE, RESUME. Każdy moduł ma właściciela ścieżek; zmiany kontraktów wymagają koordynacji. PR, testy i akceptacja użytkownika przed merge. Nie uruchamiać płatnych procesów bez uprzedniej informacji. Nie nadpisywać cudzych zmian.
