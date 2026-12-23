@@ -30,3 +30,6 @@ Repo dawidcieslik92-del/pogranicze. Gałęzie potwierdzone: archive/prealpha-0.4
 4. Uzupełniać osobne specyfikacje szczegółowe i linkować je tutaj. Każdy nowy czat zaczyna od tego pliku.
 ## Ostatni zapis
 2026-12-23: centralny handoff utworzony na main. Nie zmieniono kodu gry, nie uruchomiono testów ani płatnego CI. Najważniejszy blocker: niezweryfikowane sceny Godot i brak zaakceptowanego widoku rozgrywki. 
+
+## Aktualizacja 2026-12-23 — rynek i świat
+Dokumenty main/docs: WORLD_CONTINUITY.md, ENEMY_DESIGN.md, LOOT_LEVEL_DESIGN.md, UPGRADE_MATERIALS.md (wiążące: materiały od docelowego +6), MARKET_DESIGN.md, DEPENDENCY_REVIEW.md. Gałąź dev/economy nie zawiera projektu Godot; utworzono dev/market-core z integration/prealpha-0.5. Prototyp scripts/economy/market_ledger.gd commit 89b48720fed5d6cc6cd8fdd06e9135209cd6c99e, test tests/market_ledger_test.gd commit d0cdda1372d0c31b98f090900bd2e7faaa017b5b. Kod pamięciowy, bez integracji UI, podatku, automatycznego dopasowania, trwałości, uwierzytelniania i atomowości DB. Testy napisane, nie uruchomione. Następny krok: uruchomić godot --headless --path . --script tests/market_ledger_test.gd, poprawić błędy, zaprojektować trwałe transakcje i integrację ekwipunku. Bez płatnego CI i bez merge do main.
