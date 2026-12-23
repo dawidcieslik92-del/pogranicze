@@ -1,0 +1,2 @@
+# Architektura — propozycja
+Moduły core, world, economy, progression, presentation, network, tests. Logika domenowa niezależna od UI i transportu. Stabilne identyfikatory encji, przedmiotów i zadań. Operacje ekwipunku, depozytu i handlu atomowe, walidowane, z identyfikatorem transakcji. Zapis wersjonowany z migracjami. Docelowo serwer autorytatywny. Silnik i kontrakty techniczne do zatwierdzenia przed równoległą implementacją.
