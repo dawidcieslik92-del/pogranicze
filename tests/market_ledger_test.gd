@@ -26,4 +26,15 @@ func _initialize() -> void:
 	check(m.balance("buyer") + m.balance("seller") == 1000, "gold conservation")
 	check(m.quantity("buyer", "fang") + m.quantity("seller", "fang") == 10, "stock conservation")
 	check(m.place("buyer", "fang", -1, 10, true) == 0, "negative amount")
+	var n = Ledger.new()
+	n.gold = {"b": 1000}
+	n.stock = {"s1": {"fang": 3}, "s2": {"fang": 4}}
+	var expensive = n.place("s1", "fang", 3, 30, false)
+	var cheap = n.place("s2", "fang", 4, 20, false)
+	var order = n.place("b", "fang", 5, 40, true)
+	check(n.match_order(order) == 5, "automatic matching")
+	check(n.balance("b") == 890, "price improvement refund")
+	check(n.balance("s2") == 80 and n.balance("s1") == 30, "best price priority")
+	check(not n.offers.has(cheap) and n.offers[expensive].amount == 2, "partial resting offer")
+	check(n.quantity("b", "fang") == 5, "matched stock")
 	quit(1 if failures else 0)
