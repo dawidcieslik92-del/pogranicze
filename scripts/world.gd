@@ -41,7 +41,7 @@ var materials: Dictionary = {}
 var character_livery: Dictionary = {}
 var grade_layer: CanvasLayer
 var grade_material: ShaderMaterial
-var grade_on: bool = true
+var grade_on: bool = false
 var model_cache: Dictionary = {}
 var model_bounds: Dictionary = {}
 var player_anim_lock: float = 0.0
@@ -171,7 +171,7 @@ func build_environment() -> void:
 	env.background_color = Color("#243031")
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
 	env.ambient_light_color = Color("#bbc7d0")
-	env.ambient_light_energy = 0.72
+	env.ambient_light_energy = 1.0
 	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
 	if RenderingServer.get_current_rendering_method()=="forward_plus":
 		env.ssao_enabled=true
@@ -188,7 +188,7 @@ func build_environment() -> void:
 	var sun = DirectionalLight3D.new()
 	sun.rotation_degrees = Vector3(-43,-32,0)
 	sun.light_color = Color("#d9d9cf")
-	sun.light_energy = 0.6
+	sun.light_energy = 1.15
 	sun.shadow_enabled = true
 	sun.shadow_blur = 2.4
 	sun.directional_shadow_max_distance = 55.0
@@ -971,7 +971,7 @@ func place_model(name: String, p: Vector3, height: float, angle: float = 0.0, pa
 	if name in ["rock_moss_set_01","wooden_crate_01","wooden_barrels_01","large_castle_door"]:
 		darken_scenery(instance)
 	var b: AABB = model_bounds[path]
-	var sz = height / maxf(0.01,b.size.y)
+	var sz = minf(height / maxf(0.01,b.size.y), height * 3.0 / maxf(0.01,maxf(b.size.x,b.size.z)))
 	instance.position -= Vector3(b.get_center().x,b.position.y,b.get_center().z)
 	root.scale = Vector3.ONE*sz
 	root.position = p
@@ -1009,7 +1009,7 @@ func add_character(root: Node3D, model: String, height: float) -> void:
 	var inst=packed.instantiate() as Node3D
 	holder.add_child(inst)
 	var b=get_scene_bounds(inst)
-	var factor=height/maxf(0.01,b.size.y)
+	var factor=minf(height/maxf(0.01,b.size.y), height*1.5/maxf(0.01,maxf(b.size.x,b.size.z)))
 	inst.position-=Vector3(b.get_center().x,b.position.y,b.get_center().z)
 	holder.scale=Vector3.ONE*factor
 	apply_livery(inst,model)
@@ -1107,7 +1107,7 @@ func build_grade() -> void:
 	overlay.set_anchors_and_offsets_preset(Control.PRESET_FULL_RECT)
 	grade_material=ShaderMaterial.new()
 	grade_material.shader=preload("res://scripts/dark_grade.gdshader")
-	grade_material.set_shader_parameter("strength",1.0)
+	grade_material.set_shader_parameter("strength",0.0)
 	overlay.material=grade_material
 
 func toggle_grade() -> void:
