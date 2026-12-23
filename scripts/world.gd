@@ -170,7 +170,7 @@ func build_environment() -> void:
 	env.background_mode = Environment.BG_COLOR
 	env.background_color = Color("#243031")
 	env.ambient_light_source = Environment.AMBIENT_SOURCE_COLOR
-	env.ambient_light_color = Color("#bbc7d0")
+	env.ambient_light_color = Color("#d0d5c7")
 	env.ambient_light_energy = 1.0
 	env.tonemap_mode = Environment.TONE_MAPPER_FILMIC
 	if RenderingServer.get_current_rendering_method()=="forward_plus":
@@ -186,8 +186,8 @@ func build_environment() -> void:
 	world.environment = env
 	add_child(world)
 	var sun = DirectionalLight3D.new()
-	sun.rotation_degrees = Vector3(-43,-32,0)
-	sun.light_color = Color("#d9d9cf")
+	sun.rotation_degrees = Vector3(-48,-38,0)
+	sun.light_color = Color("#ffe5bd")
 	sun.light_energy = 1.15
 	sun.shadow_enabled = true
 	sun.shadow_blur = 2.4
@@ -299,25 +299,59 @@ func build_world() -> void:
 	spawn_enemy(portal_pos+Vector3(0,0,4),true)
 
 func house(p: Vector3, size: Vector3, roof: Color, title: String) -> void:
-	box(self,p+Vector3(0,size.y/2,0),size,Color("#949791"),"res://assets/textures/wall.jpg")
-	for x in [-1,1]:
-		for z in [-1,1]:
-			box(self,p+Vector3(x*size.x/2, size.y/2,z*size.z/2),Vector3(0.23,size.y+0.15,0.23),Color("#746d61"),"res://assets/textures/wood.jpg")
-	box(self,p+Vector3(0,0.8,size.z/2+0.03),Vector3(0.92,1.6,0.13),Color("#746d61"),"res://assets/textures/wood.jpg")
-	for x in [-1,1]:
-		var a = box(self,p+Vector3(x*size.x*0.25,size.y+0.52,0),Vector3(size.x*0.62,0.19,size.z+0.7),roof.lightened(0.04),"res://assets/textures/roof.jpg")
-		a.rotation.z = -x*0.42
-	box(self,p+Vector3(size.x*0.25,size.y+0.96,-0.7),Vector3(0.45,1.4,0.48),Color("#77736d"))
+	var w = size.x
+	var d = size.z
+	var h = size.y + 0.65
+	var timber = Color("#544236")
+	var plaster = Color("#b2a38a")
+	var wood = "res://assets/textures/wood.jpg"
+	var stone = "res://assets/textures/dark_paving.jpg"
+	var tiles = "res://assets/textures/roof.jpg"
+	box(self,p+Vector3(0,0.28,0),Vector3(w+0.18,0.56,d+0.18),Color("#77756b"),stone)
+	box(self,p+Vector3(0,h/2+0.25,0),Vector3(w,h-0.5,d),plaster,"res://assets/textures/wall.jpg")
+	for side in [-1,1]:
+		for i in range(5):
+			var x = (float(i)/4.0-0.5)*w
+			box(self,p+Vector3(x,h/2,side*(d/2+0.045)),Vector3(0.14,h,0.14),timber,wood)
+		for y in [0.58,h*0.55,h-0.08]:
+			box(self,p+Vector3(0,y,side*(d/2+0.07)),Vector3(w+0.14,0.15,0.15),timber,wood)
+		for i in [-1,1]:
+			var brace = box(self,p+Vector3(i*w*0.37,h*0.76,side*(d/2+0.08)),Vector3(0.13,h*0.55,0.13),timber,wood)
+			brace.rotation.z = i*0.52
+		for i in range(4):
+			box(self,p+Vector3(side*(w/2+0.04),h/2,(float(i)/3.0-0.5)*d),Vector3(0.14,h,0.14),timber,wood)
+		var slope = 0.58
+		var length = (w/2+0.35)/cos(slope)
+		var slab = box(self,p+Vector3(side*(w/4+0.12),h+w*0.16,0),Vector3(length,0.22,d+0.85),roof,tiles)
+		slab.rotation.z = -side*slope
+		for j in range(6):
+			var t = float(j)/5.0
+			var batten = box(self,p+Vector3(side*(w/2+0.30)*t,h+w*0.33-(w/2+0.30)*t*tan(slope)+0.13,0),Vector3(0.09,0.10,d+0.87),roof.darkened(0.22),tiles)
+			batten.rotation.z = -side*slope
+	# Timber gables fill the triangular ends beneath the roof.
+	for side in [-1,1]:
+		for i in range(15):
+			var x = (float(i)/14.0-0.5)*w
+			var rise = maxf(0.06,(w/2-absf(x))*tan(0.58))
+			box(self,p+Vector3(x,h+rise/2,side*d/2),Vector3(w/14+0.02,rise,0.16),timber.lightened(0.12),wood)
+	box(self,p+Vector3(0,h+w*0.33+0.08,0),Vector3(0.20,0.18,d+0.9),roof.darkened(0.3),tiles)
+	box(self,p+Vector3(w*0.28,h+0.95,-d*0.23),Vector3(0.56,2.1,0.62),Color("#77716a"),stone)
+	box(self,p+Vector3(w*0.28,h+2.03,-d*0.23),Vector3(0.72,0.15,0.78),Color("#514b44"),stone)
+	box(self,p+Vector3(0,1.08,d/2+0.10),Vector3(1.05,2.0,0.18),timber,wood)
+	for x in [-0.55,0.55]:
+		box(self,p+Vector3(x,1.08,d/2+0.20),Vector3(0.14,2.1,0.18),timber.darkened(0.3),wood)
+	box(self,p+Vector3(0,2.12,d/2+0.20),Vector3(1.25,0.18,0.2),timber,wood)
 	for wx in [-1,1]:
-		var wp = p+Vector3(wx*size.x*0.32,1.55,size.z/2+0.045)
-		box(self,wp,Vector3(0.65,0.72,0.17),Color("#3b352b"),"res://assets/textures/wood.jpg")
-		box(self,wp+Vector3(0,0,0.1),Vector3(0.47,0.52,0.03),Color("#745b3c"))
-		box(self,wp+Vector3(0,0,0.12),Vector3(0.05,0.58,0.04),Color("#34342c"))
-		box(self,wp+Vector3(0,0,0.12),Vector3(0.52,0.05,0.04),Color("#34342c"))
-	box(self,p+Vector3(0,size.y-0.23,size.z/2+0.08),Vector3(size.x+0.08,0.2,0.18),Color("#746047"),"res://assets/textures/wood.jpg")
-	box(self,p+Vector3(0,0.14,size.z/2+0.3),Vector3(1.3,0.26,0.65),Color("#9a9488"),"res://assets/textures/paving.jpg")
-	label3(self,title,p+Vector3(0,2.1,size.z/2+0.3),Color("#e9d4a0"))
-	blocks.append(Vector3(p.x,maxf(size.x,size.z)*0.43,p.z))
+		var wp = p+Vector3(wx*w*0.32,1.72,d/2+0.11)
+		box(self,wp,Vector3(0.78,0.82,0.15),timber.darkened(0.3),wood)
+		box(self,wp+Vector3(0,0,0.09),Vector3(0.56,0.60,0.04),Color("#b28a52"))
+		box(self,wp+Vector3(0,0,0.13),Vector3(0.07,0.65,0.06),timber)
+		box(self,wp+Vector3(0,0,0.13),Vector3(0.60,0.07,0.06),timber)
+		box(self,wp+Vector3(0,-0.43,0.12),Vector3(0.92,0.12,0.32),Color("#77756b"),stone)
+	for i in range(3):
+		box(self,p+Vector3(0,0.07+i*0.10,d/2+0.72-i*0.20),Vector3(1.5,0.14+i*0.20,0.32),Color("#8c877a"),stone)
+	label3(self,title,p+Vector3(0,2.55,d/2+0.3),Color("#e9d4a0"))
+	blocks.append(Vector3(p.x,maxf(w,d)*0.43,p.z))
 
 func lantern(p: Vector3) -> void:
 	cylinder(self,p+Vector3(0,0.8,0),1.6,0.08,0.12,Color("#574638"))
@@ -330,7 +364,7 @@ func lantern(p: Vector3) -> void:
 	add_child(light)
 
 func tree(p: Vector3, s: float) -> void:
-	place_model("pine_sapling_small",p,3.8*s,rng.randf_range(0,TAU))
+	place_model("pine_sapling_small",p,5.6*s,rng.randf_range(0,TAU))
 	if rng.randf()<0.42:
 		place_model("fern_02",p+Vector3(0.5,0,0.3),0.38,0.7)
 	blocks.append(Vector3(p.x,0.36*s,p.z))
