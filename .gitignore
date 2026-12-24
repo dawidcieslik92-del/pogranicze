@@ -13,3 +13,6 @@
 /addons/com.heroiclabs.nakama/
 /backend/.env
 /backend/data/
+
+
+/assets/probe/
