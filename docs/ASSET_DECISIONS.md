@@ -36,9 +36,11 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 - M1, [Fantasy Work Table](https://www.fab.com/listings/44e322e4-30bb-4fd5-8f17-8d1821d4b23b), zbyt realistyczny i szczegółowy.
 - N3, most Husaria Studios (b715ec4), według użytkownika usunięty. Szukać innego mostu.
 - O2, [Stylized Tree 01 Autumn](https://www.fab.com/listings/b065fe60-1e05-43f3-bd4e-a9b20dd46d0a), zbyt realistyczne.
+- O3, [Stylized Enchanted Forest](https://nickben12.itch.io/stylized-enchanted-forest-free) od Nickben12, odrzucony wizualnie.
 
 ## Otwarte decyzje i dalsze poszukiwania
 
-- N4 (sosny W_illness, 46ac3c1) pozostaje rezerwą. J2, O3 i O4 bez akceptacji. Nie liczyć ich jako nowych propozycji.
+- N4 (sosny W_illness, 46ac3c1) pozostaje rezerwą. J2 bez decyzji. Nie liczyć ich jako nowych propozycji.
+- O4, [Stylized Tree](https://www.fab.com/listings/32f9f561-c0ae-4e54-8544-9df8c899c6fc) od Roshan Nowshad, wstępnie odpowiada użytkownikowi. Zachować jako rezerwę. Szukać magicznego wariantu bliższego O1 z pełną, zaokrągloną koroną.
 - Najbliższy temat to kolejne bajkowe drzewa pasujące do O1. Sprawdzono [Stylized Forest Kit](https://symphonie-studio.itch.io/stylizedforestkit) i Nature Essentials Pack od Symphonie Studio. Pełne wersje płatne. LumaGrove od EmaceArt pominięto podczas wstępnej selekcji z powodu kanciastych koron.
 - Nadal potrzebne są spójne domy, karczma, stajnia, depozyt, ratusz, mury, drogi, most, otoczenie rynku, roślinność, skały, woda i obrzeża. Starsze listy inspiracji nie oznaczają akceptacji konkretnych modeli.
