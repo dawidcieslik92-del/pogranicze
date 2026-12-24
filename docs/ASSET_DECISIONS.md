@@ -4,7 +4,7 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 ## Jak kontynuować
 
-1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Kolejna nowa seria to P.
+1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P2.
 2. Budżet 0 zł. Najpierw przeszukaj portfolio autorów zaakceptowanych prac, zaczynając od wzorca dla danej kategorii. Dla drzew zacznij od Symphonie Studio, dla zabudowy i rekwizytów od LapaModels. Sprawdź również EmaceArt, Sem Hofstede, Das Do i Ulucuvute. Po akceptacji nowego autora dołącz go do tej grupy. Dopiero gdy brakuje pasujących darmowych prac, rozszerz poszukiwania na innych autorów.
 3. Porównuj z wcześniejszymi propozycjami po autorze, nazwie, identyfikatorze i wyglądzie także między sklepami. Nie pokazuj ponownie odrzuconych prac. Jeśli brakuje identyfikatora, sprawdź wcześniejsze porównanie przed przedstawieniem potencjalnej powtórki.
 4. Pokazuj rzeczywiste podglądy w rozmowie z numerami i bezpośrednimi linkami. Weryfikuj dostępność, zakres darmowej wersji, zależności, licencję, formaty i koszty renderowania. Odróżniaj sprawdzenie strony od pobrania. Jeśli brak trafień, nie uzupełniaj listy słabszymi modelami.
@@ -42,5 +42,6 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 - N4 (sosny W_illness, 46ac3c1) pozostaje rezerwą. J2 bez decyzji. Nie liczyć ich jako nowych propozycji.
 - O4, [Stylized Tree](https://www.fab.com/listings/32f9f561-c0ae-4e54-8544-9df8c899c6fc) od Roshan Nowshad, wstępnie odpowiada użytkownikowi. Zachować jako rezerwę. Szukać magicznego wariantu bliższego O1 z pełną, zaokrągloną koroną.
+- P1, [Stylized Cherry Blossom](https://sketchfab.com/3d-models/stylized-cherry-blossom-ae2db5f4151b406c9af3d380cf13893c) od Nabo, do oceny wizualnej. W indeksie Sketchfab CC BY i 122,1 tys. trójkątów. Potwierdzić dostępność pliku przed użyciem. Rozważyć jako pojedyncze drzewo przy N1. Alternatywa do testu to zmiana koloru liści O1.
 - Najbliższy temat to kolejne bajkowe drzewa pasujące do O1. Sprawdzono [Stylized Forest Kit](https://symphonie-studio.itch.io/stylizedforestkit) i Nature Essentials Pack od Symphonie Studio. Pełne wersje płatne. LumaGrove od EmaceArt pominięto podczas wstępnej selekcji z powodu kanciastych koron.
 - Nadal potrzebne są spójne domy, karczma, stajnia, depozyt, ratusz, mury, drogi, most, otoczenie rynku, roślinność, skały, woda i obrzeża. Starsze listy inspiracji nie oznaczają akceptacji konkretnych modeli.
