@@ -1,6 +1,12 @@
 # POGRANICZE — centralny punkt wznowienia prac
-Aktualizacja: 2026-12-24. Ten plik jest punktem wejścia dla każdego nowego czatu. Nie oznacza wdrożenia opisanych mechanik.
-## Aktualny punkt wznowienia — spójne pakiety otoczenia (24.12.2026)
+Aktualizacja: 2026-12-25. Ten plik jest punktem wejścia dla każdego nowego czatu. Nie oznacza wdrożenia opisanych mechanik.
+## Aktualny punkt wznowienia — wybór modeli (25.12.2026)
+
+Przed dalszymi poszukiwaniami przeczytaj [rejestr decyzji o modelach](ASSET_DECISIONS.md) na main. Aktualizuj go na GitHubie po kolejnych decyzjach użytkownika, aby następna rozmowa zachowała wybory i odrzucenia. Najpierw portfolio zaakceptowanych autorów, potem inni twórcy. Budżet 0 zł. Bez powtórek.
+
+Ostatnio przyjęto N1, N2 i O1. Teraz szukamy bajkowych drzew jak O1 od Symphonie Studio. O2 zbyt realistyczne, N3 niedostępny według użytkownika. H1 i H2 od LapaModels pozostają wzorcem zabudowy. Wybory dotyczą wyglądu. Stan techniczny i gałąź prac opisano poniżej.
+
+## Poprzedni punkt wznowienia — spójne pakiety otoczenia (24.12.2026)
 - Kontynuować na dev/visual-comparison, commit c6a91d5b9cbc27ff91244be41dbf5cad723ef7a8. Dawid chce gotowych, spójnych pakietów, wyglądu w kierunku szczegółowej izometrii PC i mrocznego średniowiecza; nie zmieniać widoku na zza pleców. Nie kupować niczego bez zgody, nie zastępować jakości wielkością pakietu.
 - Przegląd docs/ENVIRONMENT_PACK_REVIEW.md. Pobrano całe Godot Procedural Forest Demo (329 MiB), import Godot 4.8 kod 0, pełna scena wymaga Forward+ i nie wyrenderowała się w Compatibility; mały test 178 części MultiMesh z 3 modelami wyrenderowany, obejrzany, artystycznie odrzucony. Nie skopiowano z niego modeli, w tym plants bez indywidualnych licencji. Włączono wyłącznie gotowe niezmodyfikowane runtime GND Biomes CC BY 4.0 (addons/gnd_biomes, pełny NOTICE/LICENSE). Lokalny tests/biomes_mask_test.gd: 7/7, 256 → 209 instancji po masce drogi, 0 przy czarnej masce. Generator jest gotowy do dalszego użycia, nie jest jeszcze podpięty do mapy. Nie zmieniono scen gry ani backendu.
 - Dark Fantasy Village Sample: obejrzano rzeczywiste zrzuty, zbyt uproszczone, tylko jeden budynek; nie pobrano. Forest Forge (Fab, glTF kompletna kuźnia z otoczeniem) atrakcyjny kandydat opisowo, lecz dostępność/licencja niepotwierdzone; nie pobrano. Kolejny krok: pozyskać lepszą spójną paczkę z licencją i pokazać faktyczny render w uzgodnionym rzucie, używając GND Biomes do masek. Nie przedstawiać technicznego testu jako docelowej grafiki. Bez płatnych procesów, bez GitHub Actions, bez merge kodu do main.
