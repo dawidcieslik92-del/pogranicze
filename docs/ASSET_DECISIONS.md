@@ -43,6 +43,35 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 - N4 (sosny W_illness, 46ac3c1) pozostaje rezerwą. J2 bez decyzji. Nie liczyć ich jako nowych propozycji.
 - O4, [Stylized Tree](https://www.fab.com/listings/32f9f561-c0ae-4e54-8544-9df8c899c6fc) od Roshan Nowshad, wstępnie odpowiada użytkownikowi. Zachować jako rezerwę. Szukać magicznego wariantu bliższego O1 z pełną, zaokrągloną koroną.
 - P1, [Stylized Cherry Blossom](https://sketchfab.com/3d-models/stylized-cherry-blossom-ae2db5f4151b406c9af3d380cf13893c) od Nabo, do oceny wizualnej. W indeksie Sketchfab CC BY i 122,1 tys. trójkątów. Potwierdzić dostępność pliku przed użyciem. Rozważyć jako pojedyncze drzewo przy N1.
-- Użytkownik jest otwarty na próbę zmiany koloru liści O1. Paleta do oceny, bez ostatecznego wyboru. Po uzyskaniu modelu sprawdzić, czy liście mają osobny materiał lub maskę. Porównać w Godot zielony oryginał i fioletowy wariant przy N1 z tej samej kamery izometrycznej i przy jednakowym świetle. Zachować kolor kory, cieniowanie, przezroczystość i ruch liści. Pozostałe propozycje to jesienny pomarańcz, błękit i ciemna czerwień. Szukać też innych kształtów koron, by uniknąć powtarzalności.
+- Porównanie O1 wykonane 25.12.2026 w Godot. Fiolet czeka na ocenę. Nie zakładać akceptacji wariantu ani wdrożenia do gry. Nadal szukać innych kształtów koron.
 - Najbliższy temat to kolejne bajkowe drzewa pasujące do O1. Sprawdzono [Stylized Forest Kit](https://symphonie-studio.itch.io/stylizedforestkit) i Nature Essentials Pack od Symphonie Studio. Pełne wersje płatne. LumaGrove od EmaceArt pominięto podczas wstępnej selekcji z powodu kanciastych koron.
 - Nadal potrzebne są spójne domy, karczma, stajnia, depozyt, ratusz, mury, drogi, most, otoczenie rynku, roślinność, skały, woda i obrzeża. Starsze listy inspiracji nie oznaczają akceptacji konkretnych modeli.
+
+## Test barwy O1 w Godot 4.8
+
+Pobrano darmowy plik Oak z [itch.io Symphonie Studio](https://symphonie-studio.itch.io/stylizedforestkit). W tej wersji M_Oak01.fbx zawiera trzy poziomy szczegółowości, a paczka osiem tekstur koloru. Do porównania użyto LOD0 i T_Oak02_D.png. Przypisania shaderowe to diffuse_map = T_Oak02_D, zone_map = T_Oak01_ID, occlusion_map = T_Oak01_O, normal_tex = T_Oak01_N. Zmieniaj violet od 0 do 1. Maska ID oddziela koronę od pnia.
+
+Render POGRANICZE-O1.png, dwa kadry 1050 × 1120, Compatibility, stała kamera ortograficzna i światło. Porównanie dolnych 215 wierszy kadru obejmujących podstawę pnia wykazało 0 różnych pikseli. Scena neutralna. Bez testu obok N1 i bez animacji wiatru. Do repozytorium trafia własny kod testowy bez plików autora.
+
+```glsl
+shader_type spatial;
+render_mode cull_disabled, diffuse_burley;
+uniform sampler2D diffuse_map : source_color;
+uniform sampler2D zone_map;
+uniform sampler2D occlusion_map;
+uniform sampler2D normal_tex : hint_normal;
+uniform float violet : hint_range(0.0,1.0) = 0.0;
+void fragment() {
+ vec3 c = texture(diffuse_map,UV).rgb;
+ float leaves = smoothstep(0.14,0.28,texture(zone_map,UV).r);
+ vec3 purple = vec3(c.g*0.54,c.g*0.31+c.b*0.22,c.g*1.13);
+ float ao = texture(occlusion_map,UV).r;
+ ALBEDO = mix(c,purple,leaves*violet) * mix(0.39,1.0,ao);
+ vec3 n=texture(normal_tex,UV).rgb;
+ n.g=1.0-n.g;
+ NORMAL_MAP=n;
+ NORMAL_MAP_DEPTH=0.68;
+ ROUGHNESS=0.91;
+ SPECULAR=0.21;
+}
+```
