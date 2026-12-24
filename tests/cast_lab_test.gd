@@ -24,6 +24,12 @@ func run() -> void:
 		var skeleton: Skeleton3D = rigs[0]
 		var triangles := 0
 		for part in model.find_children("*","MeshInstance3D"):
+			if id == "Knight":
+				for surface in part.mesh.get_surface_count():
+					var mat = part.get_active_material(surface)
+					if mat is BaseMaterial3D and mat.albedo_color.a == 0:
+						push_error("Invisible knight material")
+						errors += 1
 			triangles += part.mesh.get_faces().size() / 3
 		print(id, " bounds=", box, " tris=", triangles, " bones=",skeleton.get_bone_count())
 		for clip in lab.clips[id]:

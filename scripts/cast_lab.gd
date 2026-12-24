@@ -47,6 +47,16 @@ func spawn_actor(id: String) -> bool:
 		return false
 	var model: Node3D = load(path).instantiate()
 	add_child(model)
+	# The CC0 knight conversion exported solid surfaces with MASK and alpha zero.
+	if id == "Knight":
+		for part in model.find_children("*","MeshInstance3D"):
+			for surface in part.mesh.get_surface_count():
+				var mat = part.get_active_material(surface)
+				if mat is BaseMaterial3D and mat.albedo_color.a == 0:
+					var solid := mat.duplicate() as BaseMaterial3D
+					solid.transparency = BaseMaterial3D.TRANSPARENCY_DISABLED
+					solid.albedo_color.a = 1.0
+					part.set_surface_override_material(surface,solid)
 	var box := bounds(model)
 	var found := model.find_children("*","AnimationPlayer")
 	if box.size.y <= 0 or found.is_empty():
