@@ -4,7 +4,7 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 ## Jak kontynuować
 
-1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P13.
+1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P17.
 2. Budżet 0 zł. Najpierw przeszukaj portfolio autorów zaakceptowanych prac, zaczynając od wzorca dla danej kategorii. Dla drzew zacznij od Symphonie Studio, dla zabudowy i rekwizytów od LapaModels. Sprawdź również EmaceArt, Sem Hofstede, Das Do i Ulucuvute. Po akceptacji nowego autora dołącz go do tej grupy. Dopiero gdy brakuje pasujących darmowych prac, rozszerz poszukiwania na innych autorów.
 3. Porównuj z wcześniejszymi propozycjami po autorze, nazwie, identyfikatorze i wyglądzie także między sklepami. Nie pokazuj ponownie odrzuconych prac. Jeśli brakuje identyfikatora, sprawdź wcześniejsze porównanie przed przedstawieniem potencjalnej powtórki.
 4. Pokazuj rzeczywiste podglądy w rozmowie z numerami i bezpośrednimi linkami. Weryfikuj dostępność, zakres darmowej wersji, zależności, licencję, formaty i koszty renderowania. Odróżniaj sprawdzenie strony od pobrania. Jeśli brak trafień, nie uzupełniaj listy słabszymi modelami.
@@ -88,3 +88,7 @@ void fragment() {
 - H1, H2, P3 i P5 są bezpośrednimi wzorcami architektury; ogólne podobieństwo do średniowiecznego fantasy nie wystarcza. Priorytet przestrzennych dachówek i spójności brył.
 
 - P12 LapaModels Free Stylized Architecture Set (025) — odrzucony: nowoczesna architektura. Przed prezentacją obowiązkowa kontrola rzeczywistych podglądów względem H1/H2/P3/P5; sam autor i nazwa nie wystarczą.
+
+- P13 Hamanzz — Medieval Fantasy Guildhall: wstępnie zaakceptowany jako rezerwowy ratusz/siedziba gildii do czasu znalezienia lepszego modelu. Nie jest ostatecznym wyborem; licencja, geometria i import wymagają weryfikacji.
+- P14 Hamanzz Stylized Medieval Fantasy House, P15 FireWolf Stylized House, P16 Morgan Grandjean Medieval House Stylized — odrzucone wizualnie przez użytkownika; nie proponować ponownie.
+- Kolejne propozycje od P17.
