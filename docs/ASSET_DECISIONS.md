@@ -124,3 +124,5 @@ Na podstawie rejestru i ponownie otwartych ofert (nie pełnej inspekcji grafik a
 - Założenie użytkownika: nie budujemy wodnego miasta. Główna osada lądowa; nie szukać zestawów zabudowy wodnej. P43 wycofany z selekcji w kontekście tej uwagi; identyfikacja oferty i grafiki niepotwierdzona. P42 bez decyzji. Następny numer P44.
 
 - P42 Flying Islands Free Set (6f608004-0f96-42bd-b61e-6da04b9ebbd0) i P43 wcześniej przedstawiony jako Free Fantasy Ruins (identyfikacja niepotwierdzona) — odrzucone przez użytkownika ze względu na brak zastosowania. Nie proponować ponownie. Nie wyklucza to zaakceptowanych ruin P36. Następny numer P44.
+
+- Doprecyzowanie użytkownika: latające wyspy jako koncepcja są dopuszczalne, jeśli stanowią pełnoprawną mapę eksploracji i walki, funkcjonalnie analogiczną do Doliny Orków w Metin2, a nie dekorację. Cofnięto ogólne wykluczenie koncepcji; konkretny P42 nadal niezaakceptowany, P43 odrzucony. Główne miasto pozostaje lądowe. Następny numer P44.
