@@ -1,5 +1,9 @@
 # POGRANICZE — centralny punkt wznowienia prac
 Aktualizacja: 2026-12-25. Ten plik jest punktem wejścia dla każdego nowego czatu. Nie oznacza wdrożenia opisanych mechanik.
+## Aktualizacja po przerwaniu sesji (25.12.2026, ok. 00:47 CET)
+- Zrzuty użytkownika potwierdzają zgodę na Fab EULA dla darmowych modeli POGRANICZA i komunikat poprzedniej sesji o pobraniu siedmiu zestawów LapaModels. Nie potwierdzono nazw wszystkich archiwów, ich dostępności w nowej sesji, importu ani licencji poszczególnych ofert. Nie oznaczać H1 jako zaimportowanego. Nie publikować źródeł Fab Standard w publicznym repo.
+- Zweryfikowane głowy przed tym zapisem: main 5304a83053d727f8c5afc42052b80350138d742b; dev/visual-comparison f9436d8c6f3b2c735e61ca00d8be718d9531a101. Najpierw odzyskać archiwa z poprzedniej sesji, jeśli dostępne, i zweryfikować manifest/licencje; następnie import i porównanie H1/H2, N2, O1. Nie powtarzać pobrań bez sprawdzenia. Budżet 0 zł. Brak nowego importu lub testu w tej sesji.
+
 ## Aktualny punkt wznowienia — wybór modeli (25.12.2026)
 
 Przed dalszymi poszukiwaniami przeczytaj [rejestr decyzji o modelach](ASSET_DECISIONS.md) na main. Aktualizuj go na GitHubie po kolejnych decyzjach użytkownika, aby następna rozmowa zachowała wybory i odrzucenia. Najpierw portfolio zaakceptowanych autorów, potem inni twórcy. Budżet 0 zł. Bez powtórek.
