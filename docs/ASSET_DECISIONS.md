@@ -4,7 +4,7 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 ## Jak kontynuować
 
-1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P17.
+1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P26.
 2. Budżet 0 zł. Najpierw przeszukaj portfolio autorów zaakceptowanych prac, zaczynając od wzorca dla danej kategorii. Dla drzew zacznij od Symphonie Studio, dla zabudowy i rekwizytów od LapaModels. Sprawdź również EmaceArt, Sem Hofstede, Das Do i Ulucuvute. Po akceptacji nowego autora dołącz go do tej grupy. Dopiero gdy brakuje pasujących darmowych prac, rozszerz poszukiwania na innych autorów.
 3. Porównuj z wcześniejszymi propozycjami po autorze, nazwie, identyfikatorze i wyglądzie także między sklepami. Nie pokazuj ponownie odrzuconych prac. Jeśli brakuje identyfikatora, sprawdź wcześniejsze porównanie przed przedstawieniem potencjalnej powtórki.
 4. Pokazuj rzeczywiste podglądy w rozmowie z numerami i bezpośrednimi linkami. Weryfikuj dostępność, zakres darmowej wersji, zależności, licencję, formaty i koszty renderowania. Odróżniaj sprawdzenie strony od pobrania. Jeśli brak trafień, nie uzupełniaj listy słabszymi modelami.
@@ -94,3 +94,6 @@ void fragment() {
 - Kolejne propozycje od P17.
 
 - P18 libblekibble Medieval Tavern House; P19 Joseph Montalvo Stylized Modular Medieval Building Pack; P20 Pixman Stylized Medieval House; P21 Medieval English Timber Town & Tavern — wszystkie odrzucone. Użytkownik wskazał, że część była już wcześniej odrzucona. Przed każdą prezentacją sprawdzać cały rejestr odrzuceń po autorze, nazwie i identyfikatorze oferty, niezależnie od numeracji. P17 pozostaje bez decyzji z powodu pomieszanych podglądów. Kolejny wolny numer P22.
+
+- P22 npcslayer0928 Medieval Village Free Sample (853b0a5b-3835-4d5c-8092-9bd0e35f9485) i P23 Opiamor Design Low-Poly Medieval Well (1f1d7043-b740-462d-b4fd-d388b7195c8a): wycofane jako powtórki wskazane przez użytkownika.
+- P24 Théo Lerbeil Fantasy Wooden Bridge (f40dd1979e4144469b9f115b75786889), P25 NEXIC Stylized stone bridge (5cdb5204d50f45bf9d9842cd5bffcb8e): kandydaci opisowi, CC BY, bez potwierdzenia wizualnego/importu. Nie znaleziono w aktualnym rejestrze, starsze niepełne listy nadal wymagają uzupełnienia. Następny numer P26.
