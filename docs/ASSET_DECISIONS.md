@@ -4,7 +4,7 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 ## Jak kontynuować
 
-1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P30.
+1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P33.
 2. Budżet 0 zł. Najpierw przeszukaj portfolio autorów zaakceptowanych prac, zaczynając od wzorca dla danej kategorii. Dla drzew zacznij od Symphonie Studio, dla zabudowy i rekwizytów od LapaModels. Sprawdź również EmaceArt, Sem Hofstede, Das Do i Ulucuvute. Po akceptacji nowego autora dołącz go do tej grupy. Dopiero gdy brakuje pasujących darmowych prac, rozszerz poszukiwania na innych autorów.
 3. Porównuj z wcześniejszymi propozycjami po autorze, nazwie, identyfikatorze i wyglądzie także między sklepami. Nie pokazuj ponownie odrzuconych prac. Jeśli brakuje identyfikatora, sprawdź wcześniejsze porównanie przed przedstawieniem potencjalnej powtórki.
 4. Pokazuj rzeczywiste podglądy w rozmowie z numerami i bezpośrednimi linkami. Weryfikuj dostępność, zakres darmowej wersji, zależności, licencję, formaty i koszty renderowania. Odróżniaj sprawdzenie strony od pobrania. Jeśli brak trafień, nie uzupełniaj listy słabszymi modelami.
@@ -105,3 +105,5 @@ void fragment() {
 - P27 Adman Free Medieval Environment Props Collection (e1ca7a68-3914-4756-aa15-b7133167b45c) — odrzucony przez użytkownika: wygląd elementów niespójny z LapaModels; nie proponować ponownie. Licencje, pobranie i import P26/P28 nadal do weryfikacji. Następny numer P29.
 
 - P29 LapaModels Free Crates (ef859200-bcc7-4f44-9718-9059407313c1) — odrzucony: nowocześniejsze wzornictwo, nie średniowieczne fantasy. Nie proponować ponownie. Zgodność epoki i wyglądu ma pierwszeństwo przed zgodnością autora; wykluczać współczesne i przemysłowe rekwizyty. Kolejny numer P30.
+
+- P30 blockbusterandy Old Stone Well (070d9cedecb544b59c6fdf18b0c817d2) i P31 Michał Solarek Stylized Well (bc11fc89daa3483ebe4261daa3a9dea6) — odrzucone wizualnie: niespójne z zaakceptowanymi modelami. Nie proponować ponownie. Przed dalszym szukaniem studni zweryfikować zawartość przyjętych paczek P3/P5/M2. P32 Cubic Haven Farm Tools & Props Kit (974506fd-68a4-4400-b77c-08a0fe60c2c0) pozostaje bez decyzji. Następny numer P33.
