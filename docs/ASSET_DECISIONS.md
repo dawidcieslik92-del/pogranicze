@@ -4,7 +4,7 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 ## Jak kontynuować
 
-1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P6.
+1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P12.
 2. Budżet 0 zł. Najpierw przeszukaj portfolio autorów zaakceptowanych prac, zaczynając od wzorca dla danej kategorii. Dla drzew zacznij od Symphonie Studio, dla zabudowy i rekwizytów od LapaModels. Sprawdź również EmaceArt, Sem Hofstede, Das Do i Ulucuvute. Po akceptacji nowego autora dołącz go do tej grupy. Dopiero gdy brakuje pasujących darmowych prac, rozszerz poszukiwania na innych autorów.
 3. Porównuj z wcześniejszymi propozycjami po autorze, nazwie, identyfikatorze i wyglądzie także między sklepami. Nie pokazuj ponownie odrzuconych prac. Jeśli brakuje identyfikatora, sprawdź wcześniejsze porównanie przed przedstawieniem potencjalnej powtórki.
 4. Pokazuj rzeczywiste podglądy w rozmowie z numerami i bezpośrednimi linkami. Weryfikuj dostępność, zakres darmowej wersji, zależności, licencję, formaty i koszty renderowania. Odróżniaj sprawdzenie strony od pobrania. Jeśli brak trafień, nie uzupełniaj listy słabszymi modelami.
@@ -82,3 +82,7 @@ void fragment() {
 - P4 The Fool's Foundry Medieval Tavern Kit — odrzucony stylistycznie.
 
 - P5 LapaModels Stylized Fantasy Architecture Set, https://www.fab.com/listings/317f45c9-645f-4ffd-b4cd-7065e707562b — zaakceptowany wizualnie. Zawartość, dostępność, licencja i import niezweryfikowane; opis oferty niespójny z nazwą.
+
+- P6–P8 (Anjin-San, Junki, Jose Daniel Montelongo) — wycofane z selekcji po uwadze użytkownika o niespójności wyglądu.
+- P9–P11 (SLam2Y: Stylized Medieval Cottage, Half-Timbered House, Narrow Townhouse; Fab ID 26cd98ed, 31df6854, 464a1608) — odrzucone przez użytkownika. Nie proponować ponownie.
+- H1, H2, P3 i P5 są bezpośrednimi wzorcami architektury; ogólne podobieństwo do średniowiecznego fantasy nie wystarcza. Priorytet przestrzennych dachówek i spójności brył.
