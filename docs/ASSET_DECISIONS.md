@@ -143,3 +143,5 @@ Na podstawie rejestru i ponownie otwartych ofert (nie pełnej inspekcji grafik a
 - Użytkownik wymaga różnorodnych odcieni zielonych liści także w obrębie M1/M2, nie jednego koloru na biom. Wykorzystać O1 i warianty materiału/shadera; proponowane różnice skali, obrotu i koron oraz dodatkowe gatunki, jeśli spójne. Warianty wymagają testów w Godot.
 
 - P32 Cubic Haven Farm Tools & Props Kit (974506fd-68a4-4400-b77c-08a0fe60c2c0): odrzucony przez użytkownika ze względu na niespójność stylistyczną. Zastępuje wcześniejszy status bez decyzji. Nie proponować ponownie. P48 pozostaje wolny.
+
+- HDLM Farm Crops and Feed (b2d743df-451b-4c4d-aee8-7fbbb776880e) odrzucony. P48 LuceedStudio Farm Crops 03 (f80fc94b-8c33-4e50-b8f7-3914238baea2) rezerwa warunkowa, tylko jeśli brak lepszego darmowego odpowiednika. Fab podaje GLB/glTF, pięć gatunków i modułowe podłoże; cena 0 zł niepotwierdzona. Kolejny wolny numer to P49.
