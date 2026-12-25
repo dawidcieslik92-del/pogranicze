@@ -145,3 +145,5 @@ Na podstawie rejestru i ponownie otwartych ofert (nie pełnej inspekcji grafik a
 - P32 Cubic Haven Farm Tools & Props Kit (974506fd-68a4-4400-b77c-08a0fe60c2c0): odrzucony przez użytkownika ze względu na niespójność stylistyczną. Zastępuje wcześniejszy status bez decyzji. Nie proponować ponownie. P48 pozostaje wolny.
 
 - HDLM Farm Crops and Feed (b2d743df-451b-4c4d-aee8-7fbbb776880e) odrzucony. P48 LuceedStudio Farm Crops 03 (f80fc94b-8c33-4e50-b8f7-3914238baea2) rezerwa warunkowa, tylko jeśli brak lepszego darmowego odpowiednika. Fab podaje GLB/glTF, pięć gatunków i modułowe podłoże; cena 0 zł niepotwierdzona. Kolejny wolny numer to P49.
+
+- P49 Bumroker Crops (low poly), Sketchfab 637198c4b8be41e6aeaca8cea8fb81f4: rezerwa, nie zatwierdzony do importu; sprawdzić licencję, dostępność 0 zł i geometrię. LOLIPOP Stylized Farm Objects, Sketchfab f26aea953c8d4652a6a25f5f3e424adb: odrzucony, nie proponować ponownie. Kolejny wolny numer to P50.
