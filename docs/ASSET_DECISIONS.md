@@ -4,7 +4,7 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 ## Jak kontynuować
 
-1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P37.
+1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P40.
 2. Budżet 0 zł. Najpierw przeszukaj portfolio autorów zaakceptowanych prac, zaczynając od wzorca dla danej kategorii. Dla drzew zacznij od Symphonie Studio, dla zabudowy i rekwizytów od LapaModels. Sprawdź również EmaceArt, Sem Hofstede, Das Do i Ulucuvute. Po akceptacji nowego autora dołącz go do tej grupy. Dopiero gdy brakuje pasujących darmowych prac, rozszerz poszukiwania na innych autorów.
 3. Porównuj z wcześniejszymi propozycjami po autorze, nazwie, identyfikatorze i wyglądzie także między sklepami. Nie pokazuj ponownie odrzuconych prac. Jeśli brakuje identyfikatora, sprawdź wcześniejsze porównanie przed przedstawieniem potencjalnej powtórki.
 4. Pokazuj rzeczywiste podglądy w rozmowie z numerami i bezpośrednimi linkami. Weryfikuj dostępność, zakres darmowej wersji, zależności, licencję, formaty i koszty renderowania. Odróżniaj sprawdzenie strony od pobrania. Jeśli brak trafień, nie uzupełniaj listy słabszymi modelami.
@@ -114,3 +114,5 @@ Na podstawie rejestru i ponownie otwartych ofert (nie pełnej inspekcji grafik a
 - P33 LapaModels Free Fantasy Flask (61be8c43-dafc-4fcb-ac60-93d9ea0d1c41) — zaakceptowany jako główny zasób alchemika; P34 PolyClem Magic Props (92a6e1a0-f42b-4c65-a89d-dc33be44c20d) — zaakceptowany jako uzupełnienie. Zasada nadrzędna: zaakceptowane modele LapaModels stanowią główną bazę, zaakceptowane modele innych autorów są dodatkami dobieranymi selektywnie; wcześniejsze odrzucenia pozostają w mocy. Licencje, pobranie i import P33/P34 do weryfikacji. Następny numer P35.
 
 - P35 LapaModels Environment Props Set 90 assets (95b91b97-4a37-463c-a011-17a93aee8387) — odrzucony: nowsza epoka, nie proponować ponownie. P36 LapaModels Free Stylized Ancient Arcs (13dea702-607a-4581-a681-a02200a90e82) — zaakceptowany wizualnie jako główny zasób ruin i dungeonów; licencja, pobranie i import do sprawdzenia. Następny numer P37.
+
+- P39 Scritta Free Wooden Old Cart (ec9ca5e9-1caf-4145-bcb8-6f80a2fe1fe1) — preferowany wizualnie spośród P37–P39, kandydat uzupełniający. P37 Pitchforkone i P38 JooL niepreferowane, bez jednoznacznego odrzucenia. Najpierw obowiązkowo sprawdzić LapaModels w każdej kategorii, w tym Medieval Fantasy Carts Pack (b6cc67e2-22a8-43b3-956c-192c0e4cbfe2); nie potwierdzono ceny 0 zł. Dopiero po sprawdzeniu przejść do innych autorów. Następny numer P40.
