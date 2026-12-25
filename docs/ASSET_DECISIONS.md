@@ -4,7 +4,7 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 ## Jak kontynuować
 
-1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P26.
+1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P29.
 2. Budżet 0 zł. Najpierw przeszukaj portfolio autorów zaakceptowanych prac, zaczynając od wzorca dla danej kategorii. Dla drzew zacznij od Symphonie Studio, dla zabudowy i rekwizytów od LapaModels. Sprawdź również EmaceArt, Sem Hofstede, Das Do i Ulucuvute. Po akceptacji nowego autora dołącz go do tej grupy. Dopiero gdy brakuje pasujących darmowych prac, rozszerz poszukiwania na innych autorów.
 3. Porównuj z wcześniejszymi propozycjami po autorze, nazwie, identyfikatorze i wyglądzie także między sklepami. Nie pokazuj ponownie odrzuconych prac. Jeśli brakuje identyfikatora, sprawdź wcześniejsze porównanie przed przedstawieniem potencjalnej powtórki.
 4. Pokazuj rzeczywiste podglądy w rozmowie z numerami i bezpośrednimi linkami. Weryfikuj dostępność, zakres darmowej wersji, zależności, licencję, formaty i koszty renderowania. Odróżniaj sprawdzenie strony od pobrania. Jeśli brak trafień, nie uzupełniaj listy słabszymi modelami.
@@ -99,3 +99,7 @@ void fragment() {
 - P24 Théo Lerbeil Fantasy Wooden Bridge (f40dd1979e4144469b9f115b75786889), P25 NEXIC Stylized stone bridge (5cdb5204d50f45bf9d9842cd5bffcb8e): kandydaci opisowi, CC BY, bez potwierdzenia wizualnego/importu. Nie znaleziono w aktualnym rejestrze, starsze niepełne listy nadal wymagają uzupełnienia. Następny numer P26.
 
 - P24 Théo Lerbeil Fantasy Wooden Bridge i P25 NEXIC Stylized stone bridge — oba zaakceptowane wizualnie przez Dawida, pod warunkiem możliwości skalowania do mapy i otoczenia. Przy imporcie sprawdzić wymiary, proporcje względem postaci, szerokość przejścia, wysokość nad wodą, kolizje i NavigationMesh. Preferować skalowanie jednolite; przy zmianie długości nie deformować detali, rozważyć moduły. Pobranie, licencja i test Godot nadal do weryfikacji.
+
+- P26 LapaModels Free Stylized Barrels (3a01fcab-d240-4d23-8264-1f0ca31e2d2b) — zaakceptowany wizualnie, priorytet spójności wyposażenia LapaModels.
+- P28 Minc Stockpile – Stylized Fantasy Storage Props (d3db95d9-ebf4-4ba5-92c5-d19c0e4f55df) — zaakceptowany jako uzupełnienie, selektywnie dobierać elementy pasujące do LapaModels.
+- P27 Adman Free Medieval Environment Props Collection (e1ca7a68-3914-4756-aa15-b7133167b45c) — nie wybrany, bez jednoznacznego odrzucenia; nie proponować jako nowości. Licencje, pobranie i import P26/P28 nadal do weryfikacji. Następny numer P29.
