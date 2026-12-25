@@ -97,3 +97,5 @@ void fragment() {
 
 - P22 npcslayer0928 Medieval Village Free Sample (853b0a5b-3835-4d5c-8092-9bd0e35f9485) i P23 Opiamor Design Low-Poly Medieval Well (1f1d7043-b740-462d-b4fd-d388b7195c8a): wycofane jako powtórki wskazane przez użytkownika.
 - P24 Théo Lerbeil Fantasy Wooden Bridge (f40dd1979e4144469b9f115b75786889), P25 NEXIC Stylized stone bridge (5cdb5204d50f45bf9d9842cd5bffcb8e): kandydaci opisowi, CC BY, bez potwierdzenia wizualnego/importu. Nie znaleziono w aktualnym rejestrze, starsze niepełne listy nadal wymagają uzupełnienia. Następny numer P26.
+
+- P24 Théo Lerbeil Fantasy Wooden Bridge i P25 NEXIC Stylized stone bridge — oba zaakceptowane wizualnie przez Dawida, pod warunkiem możliwości skalowania do mapy i otoczenia. Przy imporcie sprawdzić wymiary, proporcje względem postaci, szerokość przejścia, wysokość nad wodą, kolizje i NavigationMesh. Preferować skalowanie jednolite; przy zmianie długości nie deformować detali, rozważyć moduły. Pobranie, licencja i test Godot nadal do weryfikacji.
