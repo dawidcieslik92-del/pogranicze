@@ -4,7 +4,7 @@ Stan na 25.12.2026 po serii O. Akceptacja dotyczy wyglądu. Pobranie, licencję,
 
 ## Jak kontynuować
 
-1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P42.
+1. Przeczytaj ten rejestr oraz [stan projektu](PROJECT_STATE.md) na main. Po każdej kolejnej decyzji zaktualizuj rejestr na GitHubie i sprawdź zapis. Zachowuj oznaczenia, nazwę, autora, link lub ID, decyzję i jej powód. Seria P rozpoczęta. Kolejny wolny numer to P44.
 2. Budżet 0 zł. Najpierw przeszukaj portfolio autorów zaakceptowanych prac, zaczynając od wzorca dla danej kategorii. Dla drzew zacznij od Symphonie Studio, dla zabudowy i rekwizytów od LapaModels. Sprawdź również EmaceArt, Sem Hofstede, Das Do i Ulucuvute. Po akceptacji nowego autora dołącz go do tej grupy. Dopiero gdy brakuje pasujących darmowych prac, rozszerz poszukiwania na innych autorów.
 3. Porównuj z wcześniejszymi propozycjami po autorze, nazwie, identyfikatorze i wyglądzie także między sklepami. Nie pokazuj ponownie odrzuconych prac. Jeśli brakuje identyfikatora, sprawdź wcześniejsze porównanie przed przedstawieniem potencjalnej powtórki.
 4. Pokazuj rzeczywiste podglądy w rozmowie z numerami i bezpośrednimi linkami. Weryfikuj dostępność, zakres darmowej wersji, zależności, licencję, formaty i koszty renderowania. Odróżniaj sprawdzenie strony od pobrania. Jeśli brak trafień, nie uzupełniaj listy słabszymi modelami.
@@ -122,3 +122,5 @@ Na podstawie rejestru i ponownie otwartych ofert (nie pełnej inspekcji grafik a
 - P40 AdoniStylized3D Stylized Medieval Tavern Sample (9443a7e8-81ae-401a-a725-bd17fe4fd100) i P41 Stylized Medieval Signage Kit (90281564-efcc-4165-9d33-cee06ee1bd9b) — odrzucone. Nie proponować ponownie. Założenie projektowe: na obecnym etapie nie przewidujemy dostępnych wnętrz budynków; wykluczyć zestawy dedykowane wnętrzom z dalszej selekcji. Zachować wcześniej zaakceptowane rekwizyty przydatne na zewnątrz, np. przy NPC, straganach, kuźni i alchemiku. Priorytet gotowych brył zewnętrznych, elewacji i otoczenia. Następny numer P42.
 
 - Założenie użytkownika: nie budujemy wodnego miasta. Główna osada lądowa; nie szukać zestawów zabudowy wodnej. P43 wycofany z selekcji w kontekście tej uwagi; identyfikacja oferty i grafiki niepotwierdzona. P42 bez decyzji. Następny numer P44.
+
+- P42 Flying Islands Free Set (6f608004-0f96-42bd-b61e-6da04b9ebbd0) i P43 wcześniej przedstawiony jako Free Fantasy Ruins (identyfikacja niepotwierdzona) — odrzucone przez użytkownika ze względu na brak zastosowania. Nie proponować ponownie. Nie wyklucza to zaakceptowanych ruin P36. Następny numer P44.
