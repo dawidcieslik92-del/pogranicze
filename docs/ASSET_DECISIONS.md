@@ -92,3 +92,5 @@ void fragment() {
 - P13 Hamanzz — Medieval Fantasy Guildhall: wstępnie zaakceptowany jako rezerwowy ratusz/siedziba gildii do czasu znalezienia lepszego modelu. Nie jest ostatecznym wyborem; licencja, geometria i import wymagają weryfikacji.
 - P14 Hamanzz Stylized Medieval Fantasy House, P15 FireWolf Stylized House, P16 Morgan Grandjean Medieval House Stylized — odrzucone wizualnie przez użytkownika; nie proponować ponownie.
 - Kolejne propozycje od P17.
+
+- P18 libblekibble Medieval Tavern House; P19 Joseph Montalvo Stylized Modular Medieval Building Pack; P20 Pixman Stylized Medieval House; P21 Medieval English Timber Town & Tavern — wszystkie odrzucone. Użytkownik wskazał, że część była już wcześniej odrzucona. Przed każdą prezentacją sprawdzać cały rejestr odrzuceń po autorze, nazwie i identyfikatorze oferty, niezależnie od numeracji. P17 pozostaje bez decyzji z powodu pomieszanych podglądów. Kolejny wolny numer P22.
