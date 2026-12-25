@@ -141,3 +141,5 @@ Na podstawie rejestru i ponownie otwartych ofert (nie pełnej inspekcji grafik a
 - Odrzucone przez użytkownika: StyleHex Studio Stylized Forest Sample (3c1a31b6-e523-4a0f-97d0-26b0db69b6bc), Stylized Foliage (b494d1c5-8d02-48c4-9038-54bb8970a26f), ATRV Studio Cozy Nature (d6f25a58-a0ed-4491-be48-e764cb26cef6). Nie powtarzać. Wzorzec roślinności O1 Symphonie Studio, architektura LapaModels. P48 pozostaje wolny.
 
 - Użytkownik wymaga różnorodnych odcieni zielonych liści także w obrębie M1/M2, nie jednego koloru na biom. Wykorzystać O1 i warianty materiału/shadera; proponowane różnice skali, obrotu i koron oraz dodatkowe gatunki, jeśli spójne. Warianty wymagają testów w Godot.
+
+- P32 Cubic Haven Farm Tools & Props Kit (974506fd-68a4-4400-b77c-08a0fe60c2c0): odrzucony przez użytkownika ze względu na niespójność stylistyczną. Zastępuje wcześniejszy status bez decyzji. Nie proponować ponownie. P48 pozostaje wolny.
