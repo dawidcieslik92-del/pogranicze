@@ -102,4 +102,4 @@ void fragment() {
 
 - P26 LapaModels Free Stylized Barrels (3a01fcab-d240-4d23-8264-1f0ca31e2d2b) — zaakceptowany wizualnie, priorytet spójności wyposażenia LapaModels.
 - P28 Minc Stockpile – Stylized Fantasy Storage Props (d3db95d9-ebf4-4ba5-92c5-d19c0e4f55df) — zaakceptowany jako uzupełnienie, selektywnie dobierać elementy pasujące do LapaModels.
-- P27 Adman Free Medieval Environment Props Collection (e1ca7a68-3914-4756-aa15-b7133167b45c) — nie wybrany, bez jednoznacznego odrzucenia; nie proponować jako nowości. Licencje, pobranie i import P26/P28 nadal do weryfikacji. Następny numer P29.
+- P27 Adman Free Medieval Environment Props Collection (e1ca7a68-3914-4756-aa15-b7133167b45c) — odrzucony przez użytkownika: wygląd elementów niespójny z LapaModels; nie proponować ponownie. Licencje, pobranie i import P26/P28 nadal do weryfikacji. Następny numer P29.
