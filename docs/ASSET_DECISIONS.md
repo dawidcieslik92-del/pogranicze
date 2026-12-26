@@ -171,3 +171,5 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 
 - P59 TwilightHunter Wooden Watchtower lvl 1-3 (d5f58d41-9c70-430d-9894-aa7173666a45) – zaakceptowany kandydat na wieże M1/M2. Zweryfikować 0 zł, licencję, oryginalną galerię, formaty i import Godot.
 - Max3d Wooden Watchtower (4d2d6dec-e59d-47cd-9245-2173633b510c) – odrzucony, nie proponować ponownie.
+
+- M1/M2 roślinność niska: użytkownik zaakceptował kierunek wykorzystania traw O1 w różnych odcieniach zieleni, wysokościach i zagęszczeniu, z delikatnym wiatrem i optymalizacją dystansu. Krzewy, paprocie i kwiaty do uzupełnienia. LapaModels Basic Stylized Vegetation Bundle 120 assets pozostaje wzorcem bez zgody na zakup; P60 wolny. Następna kategoria: złoża rud, zioła i magiczne kryształy, z uwzględnieniem już zaakceptowanych zasobów N1.
