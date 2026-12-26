@@ -154,3 +154,5 @@ Na podstawie rejestru i ponownie otwartych ofert (nie pełnej inspekcji grafik a
 
 ## Obowiązkowa bramka selekcji zasobów — polecenie użytkownika
 Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed przedstawieniem modelu porównać rzeczywiste oryginalne grafiki z zaakceptowanymi wzorcami, odrzucić niespójne modele, potwierdzić dostępność 0 zł, licencję i zgodność formatów z Godot. Pokazywać tylko zweryfikowane grafiki właściwego produktu; nie zastępować oceny wizualnej opisem ani przypadkową miniaturą. Jeśli nie ma pasujących modeli, przejść do następnej kategorii. Priorytet kompletne M1/M2. P52 zaakceptowany, P53 i Holotna odrzucone; obraz gospodarstwa z niebieskimi dachami i wiatrakiem jest wzorcem, źródło nieustalone. Następny P54. Nie twierdzić, że import/test wykonano bez dowodu.
+
+- P54 LapaModels Stylized Medieval Walls Set 3 (https://www.fab.com/listings/084482a9-4343-4005-aedb-ec7a26d83a90): użytkownik po otrzymaniu linku do galerii stwierdził „Może być”; traktować jako wstępną akceptację wizualną, cena 0 zł, licencja i import niepotwierdzone. Nie kupować. Następny numer P55.
