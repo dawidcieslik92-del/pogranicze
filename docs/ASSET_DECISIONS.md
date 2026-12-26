@@ -168,3 +168,6 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 
 - P58 LapaModels Stylized Lowpoly Tents – zaakceptowany kandydat na obozowiska M1/M2. Cena 0 zł, licencja, oryginalna galeria, zawartość i import Godot niepotwierdzone; nie kupować.
 - murkydev Medieval Siege Camp – Free Starter oraz Imperium 3D LowPoly Medieval Fortifications Free – odrzucone przez użytkownika, nie proponować ponownie.
+
+- P59 TwilightHunter Wooden Watchtower lvl 1-3 (d5f58d41-9c70-430d-9894-aa7173666a45) – zaakceptowany kandydat na wieże M1/M2. Zweryfikować 0 zł, licencję, oryginalną galerię, formaty i import Godot.
+- Max3d Wooden Watchtower (4d2d6dec-e59d-47cd-9245-2173633b510c) – odrzucony, nie proponować ponownie.
