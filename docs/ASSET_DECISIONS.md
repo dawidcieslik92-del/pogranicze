@@ -190,3 +190,5 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 - Odrzucone wszystkie trzy propozycje zwierząt: Soresa Assets Free Low Poly Wolf + Mushroom Monster; Dimtorch Free PSX Medieval Animals; Free Low Poly Animals – Fox, Deer, Shiba, Cat, Boar, Tanuki. Nie proponować ponownie. P61 wolny. Unikać PSX, przesadnie kanciastej i kreskówkowej stylistyki; priorytet naturalnych proporcji i rzeczywistej galerii przed prezentacją.
 
 - Literock Studios Dire Wolf Lite i MeshTizo Free Wolf Pup – odrzucone (odpowiedź użytkownika na obie propozycje). Nie proponować ponownie. P61 wolny. Następne poszukiwania rozszerzyć na inne gatunki i twórców, wyłącznie oryginalne grafiki.
+
+- Dzung Dinh Lowpoly Stylized Bear oraz Lowpoly Wolf, a także Duc Tran Low poly Stylized Wolf – wszystkie odrzucone przez użytkownika, nie proponować ponownie. Tygrys Dzung Dinh pozostaje pozytywną referencją wizualną, bez potwierdzonej ceny i licencji; P61 nadal wolny. Szukać innych twórców i porównywać oryginalne grafiki przed prezentacją.
