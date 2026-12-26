@@ -194,3 +194,5 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 - Dzung Dinh Lowpoly Stylized Bear oraz Lowpoly Wolf, a także Duc Tran Low poly Stylized Wolf – wszystkie odrzucone przez użytkownika, nie proponować ponownie. Tygrys Dzung Dinh pozostaje pozytywną referencją wizualną, bez potwierdzonej ceny i licencji; P61 nadal wolny. Szukać innych twórców i porównywać oryginalne grafiki przed prezentacją.
 
 - John2044 Low-Mid Poly Woodland Wildlife Bundle – odrzucony przez użytkownika; nie proponować ponownie. P61 wolny.
+
+- Quaternius Ultimate Animated Animal Pack oraz CraftPix Free Wild Animal 3D Low Poly Models odrzucone; nie proponować ponownie. Tygrys Dzung Dinh nie jest obowiązującym wzorcem. Nowa niezatwierdzona propozycja Bitwise Gaming Shared World Props https://bitwisegaming.itch.io/shared-world-props – cztery wilki, GLB/FBX, darmowy użytek komercyjny według strony; zakaz redystrybucji modeli, brak LOD animowanych, grafiki i import niezweryfikowane. P61 wolny.
