@@ -188,3 +188,5 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 - Holotna Forest Animals – Stylized Fantasy Characters: odrzucony wizualnie przez użytkownika, nie proponować ponownie. P61 wolny. Bestiariusz M1/M2 wzorowany na Metin2: psy, wilki, dziki, niedźwiedzie, tygrysy, wrogie ugrupowania humanoidalne, silniejsze odmiany i bossowie. Szukać darmowych modeli o naturalnych proporcjach, spójnych stylistycznie, z animacjami bojowymi; nie przedstawiać niezweryfikowanych grafik.
 
 - Odrzucone wszystkie trzy propozycje zwierząt: Soresa Assets Free Low Poly Wolf + Mushroom Monster; Dimtorch Free PSX Medieval Animals; Free Low Poly Animals – Fox, Deer, Shiba, Cat, Boar, Tanuki. Nie proponować ponownie. P61 wolny. Unikać PSX, przesadnie kanciastej i kreskówkowej stylistyki; priorytet naturalnych proporcji i rzeczywistej galerii przed prezentacją.
+
+- Literock Studios Dire Wolf Lite i MeshTizo Free Wolf Pup – odrzucone (odpowiedź użytkownika na obie propozycje). Nie proponować ponownie. P61 wolny. Następne poszukiwania rozszerzyć na inne gatunki i twórców, wyłącznie oryginalne grafiki.
