@@ -158,3 +158,6 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 - P54 LapaModels Stylized Medieval Walls Set 3 (https://www.fab.com/listings/084482a9-4343-4005-aedb-ec7a26d83a90): użytkownik po otrzymaniu linku do galerii stwierdził „Może być”; traktować jako wstępną akceptację wizualną, cena 0 zł, licencja i import niepotwierdzone. Nie kupować. Następny numer P55.
 
 - LapaModels Stylized Pavements Set 1: użytkownik zaakceptował wygląd jako wzorzec nawierzchni M1/M2. Zestaw płatny według wcześniejszego rozpoznania, nie kupować; szukać darmowych odpowiedników lub wykonać własne materiały/moduły. Regularny bruk, nieregularny kamień, ziemia, omszały kamień i przejścia trawa–ziemia jako robocze warianty. P55 pozostaje wolny.
+
+- P55: ZEPHYRARTS Hand Painted Floor Pack 7 FREE – rezerwa nawierzchni, do weryfikacji.
+- P56: SphereX Free Stylized Low-Poly Water Shader (Godot 4) – użytkownik zaakceptował jako głównego kandydata wody. Rzeki, jeziora, warianty kolorystyczne, wydajność. To akceptacja kandydata, nie potwierdzenie importu; przed wdrożeniem zweryfikować źródło, cenę 0 zł, licencję MIT, faktyczne funkcje i wygląd w Godot. Drugi shader nie został zaakceptowany.
