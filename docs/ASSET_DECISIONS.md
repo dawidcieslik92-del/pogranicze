@@ -176,3 +176,5 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 
 - P60 AOM-Forge Stylized Ore (miedź, żelazo, srebro, kamienie szlachetne) – zaakceptowany kandydat; licencje, pliki, grafiki i import do sprawdzenia. Pozostałe propozycje niezaakceptowane.
 - Research Metin2: https://en-wiki.metin2.gameforge.com/index.php/Mining – 18 klasycznych surowców, 5 dodatkowych przetapialnych surowców Yohary (4 jadeity i kobalt), osobny wariant zadaniowy jadeitu mgły; polska wiki wymienia także eventowy bursztyn. Na M1/M2 7 klasycznych typów: diament, skamieniałe drewno, miedź, srebro, złoto, jadeit, ebonit. Własny podział surowców POGRANICZA do uzgodnienia, nie kopiować mechanik 1:1.
+
+- Górnictwo: użytkownik warunkowo akceptuje plan 24 surowców (7 początkowych: miedź, żelazo, cyna, srebro, węgiel, złoto, kwarc; dalsze 6+6+5), pod warunkiem skutecznej zmiany kolorystyki modeli. Test Godot na P60: osobny materiał minerału lub maska tekstury, zachować kolor skały, warianty geometrii i czytelność izometryczną; nie uznawać za wykonane przed testem. Surowce początkowe przydatne także na wysokich poziomach.
