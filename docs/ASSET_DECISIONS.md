@@ -161,3 +161,7 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 
 - P55: ZEPHYRARTS Hand Painted Floor Pack 7 FREE – rezerwa nawierzchni, do weryfikacji.
 - P56: SphereX Free Stylized Low-Poly Water Shader (Godot 4) – użytkownik zaakceptował jako głównego kandydata wody. Rzeki, jeziora, warianty kolorystyczne, wydajność. To akceptacja kandydata, nie potwierdzenie importu; przed wdrożeniem zweryfikować źródło, cenę 0 zł, licencję MIT, faktyczne funkcje i wygląd w Godot. Drugi shader nie został zaakceptowany.
+
+- LapaModels Free Stylized Pond (7a9707af-c012-4981-95fe-aacf04307070) – odrzucony przez użytkownika, nie proponować ponownie.
+- P57 Markus-3D Stylized Rocks FREE Pack (baff54d1-d43b-4924-982e-10dd910fa544) – zaakceptowany kandydat uzupełniający P46, skały M1/M2. Cena, licencja, oryginalna galeria, format i import Godot wymagają weryfikacji.
+- P56 SphereX – użytkownik akceptuje wykorzystanie również do wodospadów, jeśli funkcjonalność zostanie potwierdzona; bez dodatkowych zakupów.
