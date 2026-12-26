@@ -192,3 +192,5 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 - Literock Studios Dire Wolf Lite i MeshTizo Free Wolf Pup – odrzucone (odpowiedź użytkownika na obie propozycje). Nie proponować ponownie. P61 wolny. Następne poszukiwania rozszerzyć na inne gatunki i twórców, wyłącznie oryginalne grafiki.
 
 - Dzung Dinh Lowpoly Stylized Bear oraz Lowpoly Wolf, a także Duc Tran Low poly Stylized Wolf – wszystkie odrzucone przez użytkownika, nie proponować ponownie. Tygrys Dzung Dinh pozostaje pozytywną referencją wizualną, bez potwierdzonej ceny i licencji; P61 nadal wolny. Szukać innych twórców i porównywać oryginalne grafiki przed prezentacją.
+
+- John2044 Low-Mid Poly Woodland Wildlife Bundle – odrzucony przez użytkownika; nie proponować ponownie. P61 wolny.
