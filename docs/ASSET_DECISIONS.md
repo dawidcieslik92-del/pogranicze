@@ -173,3 +173,6 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 - Max3d Wooden Watchtower (4d2d6dec-e59d-47cd-9245-2173633b510c) – odrzucony, nie proponować ponownie.
 
 - M1/M2 roślinność niska: użytkownik zaakceptował kierunek wykorzystania traw O1 w różnych odcieniach zieleni, wysokościach i zagęszczeniu, z delikatnym wiatrem i optymalizacją dystansu. Krzewy, paprocie i kwiaty do uzupełnienia. LapaModels Basic Stylized Vegetation Bundle 120 assets pozostaje wzorcem bez zgody na zakup; P60 wolny. Następna kategoria: złoża rud, zioła i magiczne kryształy, z uwzględnieniem już zaakceptowanych zasobów N1.
+
+- P60 AOM-Forge Stylized Ore (miedź, żelazo, srebro, kamienie szlachetne) – zaakceptowany kandydat; licencje, pliki, grafiki i import do sprawdzenia. Pozostałe propozycje niezaakceptowane.
+- Research Metin2: https://en-wiki.metin2.gameforge.com/index.php/Mining – 18 klasycznych surowców, 5 dodatkowych przetapialnych surowców Yohary (4 jadeity i kobalt), osobny wariant zadaniowy jadeitu mgły; polska wiki wymienia także eventowy bursztyn. Na M1/M2 7 klasycznych typów: diament, skamieniałe drewno, miedź, srebro, złoto, jadeit, ebonit. Własny podział surowców POGRANICZA do uzgodnienia, nie kopiować mechanik 1:1.
