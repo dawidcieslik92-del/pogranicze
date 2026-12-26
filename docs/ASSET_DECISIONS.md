@@ -165,3 +165,6 @@ Najpierw portfolio zaakceptowanych autorów, przede wszystkim LapaModels. Przed 
 - LapaModels Free Stylized Pond (7a9707af-c012-4981-95fe-aacf04307070) – odrzucony przez użytkownika, nie proponować ponownie.
 - P57 Markus-3D Stylized Rocks FREE Pack (baff54d1-d43b-4924-982e-10dd910fa544) – zaakceptowany kandydat uzupełniający P46, skały M1/M2. Cena, licencja, oryginalna galeria, format i import Godot wymagają weryfikacji.
 - P56 SphereX – użytkownik akceptuje wykorzystanie również do wodospadów, jeśli funkcjonalność zostanie potwierdzona; bez dodatkowych zakupów.
+
+- P58 LapaModels Stylized Lowpoly Tents – zaakceptowany kandydat na obozowiska M1/M2. Cena 0 zł, licencja, oryginalna galeria, zawartość i import Godot niepotwierdzone; nie kupować.
+- murkydev Medieval Siege Camp – Free Starter oraz Imperium 3D LowPoly Medieval Fortifications Free – odrzucone przez użytkownika, nie proponować ponownie.
